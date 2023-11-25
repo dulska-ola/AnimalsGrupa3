@@ -2,9 +2,17 @@ package com.ggit.simulation;
 
 public class animal {
     private Vector2D position ;
+    private int id;
+    private static int counter = 0;
     public animal(Vector2D position){
         this.position = position;
+        id = counter++;
     }
+
+    public int getId() {
+        return id;
+    }
+
     public Vector2D getPosition(){
         return position;
     }
