@@ -14,8 +14,9 @@ public class Simulation {
         return width;
     }
     public static void simulateDay() {
-        System.out.println("Nowy dzień");
+        worldMap.startDay();
         worldMap.run();
         worldMap.eat();
+        worldMap.endDay();
     }
 }
